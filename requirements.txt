@@ -1,6 +1,0 @@
-python-dotenv~=1.1.0
-langchain-google-genai~=2.1.4
-langchain~=0.3.25
-langchain-core~=1.4.0
-pandas~=2.2.3
-streamlit~=1.45.1
