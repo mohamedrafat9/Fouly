@@ -1,4 +1,4 @@
-# Uniboot AI
+# Unibot AI
 
 An AI-powered academic assistant: students ask questions about their
 department, courses, lectures, study materials, schedules and exams, and get
